@@ -20,12 +20,10 @@ Together they show that a lex order on 2P that induces a unimodular and lex-VD t
 
 ## The Claim
 
-> Exactly 96 of the 8! = 40320 orders of the lattice points of P are **good** for c = 1, and **no** order
-> of P induces a good placing triangulation T_c of cP for c = 2.
+> Exactly 96 of the 8! = 40320 orders of the lattice points of P are **unimodular and lex-VD** for c = 1, and **no** order
+> of P induces a unimodular and lex-VD placing triangulation T_c of cP for c = 2.
 
-Here **good** means that the placing triangulation is unimodular and lex-VD (see the conventions below).
-
-| c | lattice points of cP | orders tested | in_lex squarefree | good |
+| c | lattice points of cP | orders tested | in_lex squarefree | unimodular and lex-VD |
 |---|---|---|---|---|
 | 1 | 8  | 40320 | 396 | **96** |
 | 2 | 34 | 40320 | 88  | **0**  |
