@@ -56,7 +56,7 @@ runClaim 2        -- about 85 minutes
    `No good orders.` if there are none;
 3. a final summary with the totals and the cpu time.
 
-### Verifying the Claim
+### Output
 
 - **c = 1.** `runClaim 1` must end with
 
