@@ -12,11 +12,11 @@ The folder contains three scripts:
 
 | file | what it does | running time |
 |---|---|---|
-| `verify-example.m2` | checks the Claim below: no order of P **induces** a good placing triangulation of 2P | 40 s (c = 1), 85 min (c = 2) |
-| `verify_lex_order_2P.m2` | checks an order of the 34 points of 2P, **not induced** from P, whose placing triangulation is good | under 1 s |
+| `verify-example.m2` | checks the Claim below: no order of P **induces** a unimodular and lex-VD placing triangulation of 2P | 40 s (c = 1), 85 min (c = 2) |
+| `verify_lex_order_2P.m2` | checks an order of the 34 points of 2P, **not induced** from P, whose placing triangulation is unimodular and lex-VD | under 1 s |
 | `lexsearch_arbitrary_order.py` | the randomized search that found that order | time limit chosen by the user |
 
-Together they show that for 2P a good lex order exists, but it cannot be found among the orders induced from P.
+Together they show that a lex order on 2P that induces a unimodular and lex-VD triangulation exists, but it cannot be found among the orders induced from P.
 
 ## The Claim
 
